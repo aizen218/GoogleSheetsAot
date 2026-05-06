@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "auRdLM0bENo=",
+  "success": true,
+  "projectFilePath": "/home/vin/Desktop/CSharp/GoogleSheetsAot/GoogleSheetsAot.csproj",
+  "expectedPackageFiles": [
+    "/home/vin/.nuget/packages/microsoft.net.illink.tasks/10.0.7/microsoft.net.illink.tasks.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

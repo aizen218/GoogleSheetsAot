@@ -1,0 +1,11 @@
+/home/vin/Desktop/CSharp/GoogleSheetsAot/bin/Debug/net10.0/GoogleSheetsAot.deps.json
+/home/vin/Desktop/CSharp/GoogleSheetsAot/bin/Debug/net10.0/GoogleSheetsAot.dll
+/home/vin/Desktop/CSharp/GoogleSheetsAot/bin/Debug/net10.0/GoogleSheetsAot.pdb
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.GeneratedMSBuildEditorConfig.editorconfig
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.AssemblyInfoInputs.cache
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.AssemblyInfo.cs
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.csproj.CoreCompileInputs.cache
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.dll
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/refint/GoogleSheetsAot.dll
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/GoogleSheetsAot.pdb
+/home/vin/Desktop/CSharp/GoogleSheetsAot/obj/Debug/net10.0/ref/GoogleSheetsAot.dll

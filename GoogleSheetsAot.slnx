@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GoogleSheetsAot.Sample/GoogleSheetsAot.Sample.csproj" />
+  <Project Path="GoogleSheetsAot/GoogleSheetsAot.csproj" />
+</Solution>
