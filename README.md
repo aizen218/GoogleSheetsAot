@@ -24,7 +24,7 @@ Includes **GoogleSheetsAot.Sample**, a console app demonstrating batch read/writ
 ### Repository layout
 
 ```
-CSharp/
+/
 ├── README.md
 ├── GoogleSheetsAot/
 │   ├── Json/
